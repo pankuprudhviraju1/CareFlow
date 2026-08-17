@@ -1,0 +1,1 @@
+{% extends 'hospital/base.html' %}{% block content %}<div class="formpage"><small>{{ kicker }}</small><h1>{{ title }}</h1><p>Fields are validated and every successful change is written to the audit trail.</p><form method="post" class="record">{% csrf_token %}{{ form.as_p }}<button class="primary">Save securely</button><a href="/">Cancel</a></form></div>{% endblock %}
