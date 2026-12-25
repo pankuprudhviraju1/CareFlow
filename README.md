@@ -1,12 +1,16 @@
-# CareFlow HMS
+# CareFlow
 
-A secure, workflow-driven hospital operations platform built with Django. CareFlow coordinates patient registration, clinician schedules, appointment state, audit trails, and a safety-bounded care navigator.
+**Schedule hospital visits without double-booking a clinician.** This Django application connects patient registration, appointment scheduling and an audit trail. A rule-based navigator helps staff find services and flags urgent language for escalation.
+
+[Scheduling models](hospital/models.py) · [Request handlers](hospital/views.py) · [Tests](hospital/tests.py)
 
 ![Django](https://img.shields.io/badge/Django-5.2-0c4b33) ![Security](https://img.shields.io/badge/security-audit_logged-167454) ![Tests](https://img.shields.io/badge/tests-automated-22c55e)
 
 ## Quick start
 
 ```bash
+git clone https://github.com/pankuprudhviraju1/CareFlow.git
+cd CareFlow
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -48,8 +52,10 @@ This portfolio application uses synthetic data only. The assistant provides oper
 
 PostgreSQL, Celery reminders, role-based permissions, FHIR interoperability, encrypted document storage, OpenTelemetry, rate limits, and a patient portal.
 
-## Author
-
-Prudhvi Raju Panku — [GitHub](https://github.com/pankuprudhviraju1) · [LinkedIn](https://www.linkedin.com/in/p-prudhvi-raju/)
+## License
 
 MIT License.
+
+---
+
+[CareFlow on GitHub](https://github.com/pankuprudhviraju1/CareFlow) · [Prudhvi Raju Panku](https://github.com/pankuprudhviraju1) · [LinkedIn](https://www.linkedin.com/in/p-prudhvi-raju/)
